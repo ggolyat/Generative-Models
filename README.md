@@ -1,7 +1,7 @@
 # ML practice: Generative Models
 
 This is an assignment practice.  
-In this assignment, we study generative modeling on 2D synthetic datasets by implementing and comparing three representative model families: GAN, DDPM, and DDIM. The primary objective is to train these models on the checkerboard dataset and evaluate their ability to learn and reproduce the target distribution. Implementing MeanFlow is optional and will be counted as extra credit.
+Practice generative modeling on 2D synthetic datasets by implementing and comparing three representative model families: GAN, DDPM, and DDIM. The primary objective is to train these models on the checkerboard dataset and evaluate their ability to learn and reproduce the target distribution. Implementing MeanFlow is optional and will be counted as extra credit.
 
 
 ## 🧩 Setup
@@ -225,9 +225,3 @@ In this section, you will visualize the learned distributions through GIF animat
 2. DDPM: Visual quality is excellent. The squares are uniformly filled with points, and the edges are crisp and clean. It almost perfectly replicates the ground truth distribution.
 
 3. DDIM: Produces a high-quality result that is visually comparable to DDPM. It successfully maintains the complex multi-modal structure (the separate squares) even with the accelerated sampling process.
-
-
-📚 Notes
-- Ensure your results are reproducible by fixing random seeds and clearly specifying configurations.
-- All figures, tables, and experiment descriptions should be self-contained and interpretable without referring to external materials.
-- Please maintain clarity and organization throughout your report and code structure.
